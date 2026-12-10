@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>福隆觀光 3D 微縮場景</title>
+  <!-- 引入 p5.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 引入 Three.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 直接匯入全班共用伺服器 mp.js（不另建本地 mp.js） -->
+  <script src="https://cfchen58.synology.me:3443/mp.js"></script>
+  <style>
+    /* 消除網頁預設邊距並隱藏捲軸 */
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #b3e5fc; }
+  </style>
+</head>
+<body>
+  <!-- 先載入場景建構模組 -->
+  <script src="scene.js"></script>
+  <!-- 再載入主程式與互動邏輯 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
